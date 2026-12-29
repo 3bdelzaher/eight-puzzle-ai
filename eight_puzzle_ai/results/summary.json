@@ -1,0 +1,72 @@
+{
+  "BFS": {
+    "avg_length": 21.142857142857142,
+    "avg_expanded": 91157.01785714286,
+    "avg_time_ms": 132.09215962500411,
+    "avg_max_frontier": 15647.964285714286,
+    "solution_quality": 1.0,
+    "optimal_rate": 1.0,
+    "success_rate": 1.0,
+    "expanded_vs_manhattan": 21.780728926663596
+  },
+  "UCS": {
+    "avg_length": 21.142857142857142,
+    "avg_expanded": 91157.01785714286,
+    "avg_time_ms": 356.5057043214332,
+    "avg_max_frontier": 15647.964285714286,
+    "solution_quality": 1.0,
+    "optimal_rate": 1.0,
+    "success_rate": 1.0,
+    "expanded_vs_manhattan": 21.780728926663596
+  },
+  "A* (Misplaced)": {
+    "avg_length": 21.142857142857142,
+    "avg_expanded": 33741.30357142857,
+    "avg_time_ms": 153.36771825000082,
+    "avg_max_frontier": 9697.642857142857,
+    "solution_quality": 1.0,
+    "optimal_rate": 1.0,
+    "success_rate": 1.0,
+    "expanded_vs_manhattan": 8.062025327257523
+  },
+  "A* (Manhattan)": {
+    "avg_length": 21.142857142857142,
+    "avg_expanded": 4185.214285714285,
+    "avg_time_ms": 17.80992437500219,
+    "avg_max_frontier": 1903.607142857143,
+    "solution_quality": 1.0,
+    "optimal_rate": 1.0,
+    "success_rate": 1.0,
+    "expanded_vs_manhattan": 1.0
+  },
+  "Greedy (Manhattan)": {
+    "avg_length": 40.82142857142857,
+    "avg_expanded": 278.625,
+    "avg_time_ms": 1.0431064285723681,
+    "avg_max_frontier": 194.16071428571428,
+    "solution_quality": 0.5822521134951583,
+    "optimal_rate": 0.14285714285714285,
+    "success_rate": 1.0,
+    "expanded_vs_manhattan": 0.06657365214274744
+  },
+  "Learned A* (MLP)": {
+    "avg_length": 21.178571428571427,
+    "avg_expanded": 155.64285714285714,
+    "avg_time_ms": 8.402411446432723,
+    "avg_max_frontier": 121.08928571428571,
+    "solution_quality": 0.9982142857142857,
+    "optimal_rate": 0.9821428571428571,
+    "success_rate": 1.0,
+    "expanded_vs_manhattan": 0.03718874268257301
+  },
+  "Optimized Weighted A* (GA)": {
+    "avg_length": 21.178571428571427,
+    "avg_expanded": 76.66071428571429,
+    "avg_time_ms": 5.413989678573777,
+    "avg_max_frontier": 64.55357142857143,
+    "solution_quality": 0.9985119047619048,
+    "optimal_rate": 0.9821428571428571,
+    "success_rate": 1.0,
+    "expanded_vs_manhattan": 0.018317034458041066
+  }
+}
